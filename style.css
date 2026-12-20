@@ -561,6 +561,14 @@ p {
 .more-link a { color: var(--accent); text-decoration: none; font-weight: 600; }
 .more-link a:hover { text-decoration: underline; }
 
+/* Featured project (full width on desktop) */
+.project-card.featured { grid-column: 1 / -1; }
+
+@media (min-width: 769px) {
+    .project-card.featured { flex-direction: row; align-items: stretch; gap: 24px; }
+    .project-card.featured .project-thumb { width: 280px; height: auto; flex-shrink: 0; }
+}
+
 /* ---------- Contact ---------- */
 .contact > .container > p { font-size: 1.1rem; margin-bottom: 20px; max-width: 700px; }
 
